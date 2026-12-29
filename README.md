@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-pt-dark.jpg">
-  <img src="assets/banner-pt.jpg" alt="Banner. À esquerda, o nome Vocabulário da Marca e a frase: Uma página com a palavra certa para cada coisa, combinada entre você e a IA. À direita, a ursa Chocolat abraça um pote com três etiquetas diferentes e segura a vermelha">
+  <img src="assets/banner-pt.jpg" alt="Banner. À esquerda, o nome Vocabulário da Marca e a frase: Um nome único para cada produto, serviço ou promessa da marca. À direita, a ursa Chocolat abraça um pote com três etiquetas diferentes e segura a vermelha">
 </picture>
 
 # Vocabulário da Marca
