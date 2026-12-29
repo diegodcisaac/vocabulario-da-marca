@@ -62,7 +62,7 @@ Include at least one customer message, because it shows the terms the audience u
 
 ### In the Claude app, without a terminal
 
-1. On this page, click **Code**, then **Download ZIP**. Unzip the file.
+1. On the [main page of the repository](https://github.com/diegodcisaac/vocabulario-da-marca), click **Code**, then **Download ZIP**. Unzip the file.
 2. Open the `skills` folder and compress the `vocabulario-da-marca` folder inside it.
 3. In Claude, open **Plugins**, click **Add**, then **Upload plugin**, and send the compressed file. If the menu shows **Customize**, go to Skills, click **+**, then **Create skill** and **Upload a skill**.
 4. Start a conversation and send the texts.
