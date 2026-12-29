@@ -1,4 +1,7 @@
-![vocabulario-da-marca](assets/banner.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-pt-dark.jpg">
+  <img src="assets/banner-pt.jpg" alt="Banner. À esquerda, o nome Vocabulário da Marca e a frase: Uma página com a palavra certa para cada coisa, combinada entre você e a IA. À direita, a ursa Chocolat abraça um pote com três etiquetas diferentes e segura a vermelha">
+</picture>
 
 # Vocabulário da Marca
 
@@ -37,6 +40,8 @@ Copie um destes e complete:
 Uma mensagem de cliente ajuda muito. Apague nome e telefone antes de colar.
 
 ## O que você recebe
+
+![Chocolat ao lado de objetos em fila, cada um com uma etiqueta vermelha igual](assets/chocolat-cena.jpg)
 
 1. Uma página com as palavras da marca, o que cada uma quer dizer e quais evitar.
 2. As frases dos seus textos que mudam, já com a troca.
@@ -83,7 +88,9 @@ O método vem da [`domain-modeling`](https://github.com/mattpocock/skills/tree/m
 
 ## Autor
 
-Feito por [Diego Isaac](https://diegoisaac.com.br), estrategista de marcas explorando a IA.
+<img src="assets/chocolat.png" align="right" width="120" alt="Chocolat, uma ursa marrom com uma pequena flor branca junto à orelha">
+
+Feito por [Diego Isaac](https://diegoisaac.com.br), estrategista de marcas explorando a IA, com a ajuda da Chocolat, a assistente pessoal de IA que aparece nas imagens desta página.
 
 ## Licença
 
