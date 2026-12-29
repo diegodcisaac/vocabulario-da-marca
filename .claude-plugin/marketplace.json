@@ -1,0 +1,33 @@
+{
+  "name": "vocabulario-da-marca",
+  "owner": {
+    "name": "Diego Isaac",
+    "url": "https://github.com/diegodcisaac"
+  },
+  "metadata": {
+    "description": "Combine com a IA que palavra a marca usa para cada coisa e saia com uma página para colar em qualquer conversa.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "vocabulario-da-marca",
+      "source": "./",
+      "description": "Combine com a IA que palavra a marca usa para cada coisa e saia com uma página para colar em qualquer conversa.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Diego Isaac"
+      },
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "marca",
+        "branding",
+        "marketing",
+        "vocabulario",
+        "glossario",
+        "brand-strategy",
+        "glossary"
+      ]
+    }
+  ]
+}
