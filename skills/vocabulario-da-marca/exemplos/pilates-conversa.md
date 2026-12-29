@@ -1,7 +1,7 @@
 # Conversa: o vocabulário de um estúdio de pilates
 
-Caso inventado. O estúdio, a dona, os textos e as falas são fictícios. A página
-que saiu daqui está em [pilates-vocabulario.md](pilates-vocabulario.md).
+O caso é fictício, assim como o estúdio, a dona, os textos e as falas. A página
+resultante está em [pilates-vocabulario.md](pilates-vocabulario.md).
 
 ## O que a dona colou
 

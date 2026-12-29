@@ -13,19 +13,19 @@ description: >-
 license: MIT
 metadata:
   author: Diego Isaac
-  version: 0.1.0
+  version: 0.1.1
 ---
 
 # vocabulario-da-marca
 
-Escolher uma palavra para cada coisa, junto com a pessoa, e deixar isso escrito.
+Definir, com a pessoa, um termo para cada produto, público ou promessa e registrar a decisão.
 
 Quando a marca tem três nomes para a mesma oferta, cada pessoa e cada IA escolhe
-um. O cliente lê três nomes e pensa que são três ofertas. A página de
-vocabulário resolve a escolha uma vez.
+um. O cliente lê três nomes e entende três ofertas. A página de vocabulário
+resolve a escolha uma única vez.
 
 O modelo traz as confusões que encontrou e recomenda uma saída. A pessoa decide,
-porque só ela sabe o que acontece no balcão.
+porque só ela conhece a operação.
 
 ## Lê antes
 
@@ -72,7 +72,7 @@ segunda vez, quem compra para outra pessoa.
 Se a resposta contradiz um texto que a pessoa colou, dizer na hora: "o site fala
 em avaliação gratuita, e você me disse que a primeira aula é paga. Qual vale?"
 
-Se forem duas coisas, são dois termos. Juntar à força cria a próxima confusão.
+Se forem duas coisas, são dois termos. Uma fusão forçada cria a próxima confusão.
 
 ### 4. Escolher a palavra
 
@@ -82,8 +82,8 @@ Na dúvida entre duas, vale esta ordem:
 2. A que o cliente já usa.
 3. A que a equipe consegue dizer em voz alta sem explicar.
 
-Palavra genérica ganha sobrenome quando pode ser duas coisas: "programa de
-indicação", e não só "programa".
+Uma palavra genérica recebe um complemento quando pode designar duas coisas:
+"programa de indicação" em vez de "programa".
 
 A palavra do cliente entra ao lado da palavra da marca, mesmo quando a escolha é
 outra. É por ela que ele procura e pergunta. Usar só o que apareceu em mensagem,
@@ -118,7 +118,7 @@ Se uma for não, seguir sem registro. A forma está em `referencias/decisoes.md`
 - Termo que mudou: trocar a definição e passar a palavra antiga para "Evitar".
 - Termo que ninguém usa mais: sugerir tirar.
 
-Página boa também encolhe. Passando de vinte termos, propor um corte: sai o que
+A página também precisa de cortes. Acima de vinte termos, propor uma redução: sai o que
 qualquer pessoa do ramo já entende.
 
 ## Fechar

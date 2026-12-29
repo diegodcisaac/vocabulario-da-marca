@@ -1,6 +1,6 @@
 # Vocabulário do Estúdio Raiz
 
-Caso inventado. Esta é a página que saiu da [conversa](pilates-conversa.md).
+O caso é fictício. Esta página resulta da [conversa](pilates-conversa.md).
 
 Atualizado em 29/12/2026.
 

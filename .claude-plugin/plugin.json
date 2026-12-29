@@ -1,7 +1,7 @@
 {
   "name": "vocabulario-da-marca",
-  "description": "Combine com a IA que palavra a marca usa para cada coisa e saia com uma página para colar em qualquer conversa.",
-  "version": "0.1.0",
+  "description": "Padronize a terminologia da marca: um nome para cada produto, serviço ou promessa, em uma página que a equipe e a IA possam consultar.",
+  "version": "0.1.1",
   "author": {
     "name": "Diego Isaac",
     "url": "https://github.com/diegodcisaac"
